@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Image Test Page</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+    img {
+      width: 250px;
+      margin: 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Image Test Page</h2>
+
+  <p>Below are three images loaded from GitHub:</p>
+
+  <img src="https://raw.githubusercontent.com/maartenluijt/ecg-test/main/0117.png" alt="Image 1" />
+  <img src="https://raw.githubusercontent.com/maartenluijt/ecg-test/main/0118.png" alt="Image 2" />
+  <img src="https://raw.githubusercontent.com/maartenluijt/ecg-test/main/0119.png" alt="Image 3" />
+
+</body>
+</html>
